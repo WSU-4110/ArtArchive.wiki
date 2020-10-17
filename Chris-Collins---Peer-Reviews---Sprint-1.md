@@ -7,6 +7,13 @@
 ### 9/10
 Excellent management of meetings and resources, minimal procrastination in assignment submission.
 
+## Chris
+- FR5 - Salesboard
+
+### 9/10
+Solid understanding of integration frameworks, need to more clearly state issues with integration.
+
+
 ## Aayesha
 - FR14 - Sign in page
 
