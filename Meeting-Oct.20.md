@@ -1,3 +1,3 @@
-Who attended: Ashley, Eshita, Aayesha, Chris, Shahreen
+# Who attended: Ashley, Eshita, Aayesha, Chris, Shahreen
 
 What was done: During this meeting we had each member download MySQL and IntelliJ Ultimate to establish the back-end connection for our database. The connection was successfully established during the meeting. 
