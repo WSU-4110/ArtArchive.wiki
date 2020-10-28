@@ -19,7 +19,7 @@ Great leader, always calm and encourages team to get work done timely.
  - FR. 5 Salesboard
 ### Rating: 10/10
 ### Areas to improve:
-Extremely helpful in coding and project concepts. Always has enthusiasm for the project.
+Extremely helpful in coding and project concepts. Always has enthusiasm for the project. Very good at presenting to class about our project.
 
 ## Shahreen
 ### Contributions:
