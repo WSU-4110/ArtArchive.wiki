@@ -15,4 +15,4 @@ Challenges: Issue with connecting the threads.
 Challenges: Still need to complete database connection from back end to front end.
 
 **Aayesha:** Worked on FR. 13
-Challenges: 
+Challenges: Making cosmetic changes, had one file that was giving lost of issues 
