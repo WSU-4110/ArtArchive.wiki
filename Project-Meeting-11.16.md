@@ -1,0 +1,11 @@
+**Who attended:** Chris, Shahreen, Ashley
+
+**Time spent:** 7:00pm to 9:00pm
+
+**What was done:** We worked on creating the backend setup for our website that would connect our website to the database. We decided to work on two separate strategies so we would have at least one working by the end of our work. 
+
+**Ashley:** worked with phpmyadmin using XAMPP. Was able to establish a connection to the database but was unable to run any queries. 
+
+**Shahreen:**
+
+**Chris:** 
