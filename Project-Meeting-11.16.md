@@ -6,6 +6,6 @@
 
 **Ashley:** worked with phpmyadmin using XAMPP. Was able to establish a connection to the database but was unable to run any queries. 
 
-**Shahreen:**
+**Shahreen:** worked with both Chris and Ashley to set up the connections and helped run research for what was needed.
 
 **Chris:** 
