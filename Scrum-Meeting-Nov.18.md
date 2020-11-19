@@ -16,7 +16,7 @@ Challenges: No current challenges. Will be attending the next back-end meeting.
 
 **Chris:** Assigned to FR. 11. Attended meeting 11-16 and is working on connecting the backend with JSP. 
 
-Challenges: Troubles with JSP testing. Will be attending the next back-end meeting.
+Challenges: Troubles with JSP testing. Will be attending the next back-end meeting. Established Apache Tomcat server and intellij integrations, all dependencies resolved.
 
 **Aayesha:** Assigned to FR. 10. Worked on the assigned feature and polishing previous features. 
 
