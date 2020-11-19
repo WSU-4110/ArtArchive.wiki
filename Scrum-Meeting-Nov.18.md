@@ -20,4 +20,4 @@ Challenges: Troubles with JSP testing. Will be attending the next back-end meeti
 
 **Aayesha:** Assigned to FR. 10. Worked on the assigned feature and polishing previous features. 
 
-Challenges: No current challenges. Worked on the assigned features. 
+Challenges: Making cosmetic changes to layout and appearance. Will work with team members on new feature from this meeting.  
