@@ -8,4 +8,4 @@
 
 **Shahreen:** worked with both Chris and Ashley to set up the connections and helped run research for what was needed.
 
-**Chris:** worked on setting up a JSP to connect the backend. Is getting a 404 error when trying to test the connection. 
+**Chris:** worked on setting up JSP to connect the backend. Is getting a 404 error when trying to test the connection. 
