@@ -6,7 +6,7 @@
 
 Challenges: No current challenges.
 
- Fnu Shifatunnoor(Eshita): Assigned to FR. 4 & FR.9 
+ **Fnu Shifatunnoor(Eshita):** Assigned to FR. 4 & FR.9 
 
 Challenges: No current challenges. 
 
