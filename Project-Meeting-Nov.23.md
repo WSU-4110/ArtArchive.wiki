@@ -8,4 +8,4 @@
 
 **Shahreen:** worked with both Chris and Ashley to set up the connections and helped run research for what was needed.
 
-**Chris:** worked on setting up JSP to connect the backend. 
+**Chris:** Inspected JSP, removed legacy css and added bootstrap css in older pages, noted php research by Ashley and implemented IntelliJ operations.
